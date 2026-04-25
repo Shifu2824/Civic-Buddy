@@ -1,0 +1,32 @@
+[
+  {
+    "keywords": ["how", "register", "vote", "voter id", "apply"],
+    "question": "How do I register to vote?",
+    "answer": "You can register to vote online through the National Voters' Service Portal (NVSP) at voters.eci.gov.in. You need to fill out Form 6. You must be an Indian citizen, 18 years or older, and a resident of the polling area."
+  },
+  {
+    "keywords": ["nota", "what is nota", "none of the above"],
+    "question": "What is NOTA?",
+    "answer": "NOTA stands for 'None Of The Above'. It is an option on the voting machine that allows you to officially register a vote of rejection for all candidates contesting in your constituency. However, even if NOTA gets the highest votes, the candidate with the next highest votes is declared the winner."
+  },
+  {
+    "keywords": ["evm", "what is evm", "electronic voting machine"],
+    "question": "What is an EVM?",
+    "answer": "EVM stands for Electronic Voting Machine. It is an electronic device used for recording votes. An EVM consists of two units: a Control Unit (with the polling officer) and a Balloting Unit (placed inside the voting compartment for voters to cast their vote)."
+  },
+  {
+    "keywords": ["vvpat", "what is vvpat", "slip"],
+    "question": "What is VVPAT?",
+    "answer": "VVPAT stands for Voter Verifiable Paper Audit Trail. It is an independent system attached to EVMs that allows voters to verify that their vote was cast correctly. When a vote is cast, a paper slip is printed containing the serial number, name, and symbol of the candidate, which is visible for 7 seconds before dropping into a sealed box."
+  },
+  {
+    "keywords": ["mcc", "model code of conduct", "code of conduct"],
+    "question": "What is the Model Code of Conduct (MCC)?",
+    "answer": "The Model Code of Conduct is a set of guidelines issued by the Election Commission of India to regulate political parties and candidates prior to elections. It aims to ensure free and fair elections. It comes into effect as soon as the election schedule is announced."
+  },
+  {
+    "keywords": ["who won", "2024", "lok sabha", "prime minister"],
+    "question": "Who won the 2024 Lok Sabha Elections?",
+    "answer": "In the 2024 Lok Sabha elections, the National Democratic Alliance (NDA) secured a majority with 293 seats, with the BJP winning 240 seats. The I.N.D.I.A bloc won 234 seats, with the INC winning 99. Narendra Modi (BJP) secured a third term as Prime Minister."
+  }
+]

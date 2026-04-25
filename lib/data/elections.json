@@ -1,0 +1,109 @@
+{
+  "lokSabha2024": {
+    "totalSeats": 543,
+    "majorityMark": 272,
+    "turnoutPercentage": 65.79,
+    "results": [
+      { "id": "bjp", "name": "Bharatiya Janata Party", "abbr": "BJP", "seats": 240, "alliance": "NDA" },
+      { "id": "inc", "name": "Indian National Congress", "abbr": "INC", "seats": 99, "alliance": "INDIA" },
+      { "id": "sp", "name": "Samajwadi Party", "abbr": "SP", "seats": 37, "alliance": "INDIA" },
+      { "id": "tmc", "name": "All India Trinamool Congress", "abbr": "TMC", "seats": 29, "alliance": "INDIA" },
+      { "id": "dmk", "name": "Dravida Munnetra Kazhagam", "abbr": "DMK", "seats": 22, "alliance": "INDIA" },
+      { "id": "tdp", "name": "Telugu Desam Party", "abbr": "TDP", "seats": 16, "alliance": "NDA" },
+      { "id": "jdu", "name": "Janata Dal (United)", "abbr": "JD(U)", "seats": 12, "alliance": "NDA" },
+      { "id": "ssubt", "name": "Shiv Sena (UBT)", "abbr": "SS(UBT)", "seats": 9, "alliance": "INDIA" },
+      { "id": "ncpsp", "name": "NCP (Sharad Pawar)", "abbr": "NCP(SP)", "seats": 8, "alliance": "INDIA" },
+      { "id": "ss", "name": "Shiv Sena (Shinde)", "abbr": "SHS", "seats": 7, "alliance": "NDA" },
+      { "id": "ljp", "name": "Lok Janshakti Party(RV)", "abbr": "LJP(RV)", "seats": 5, "alliance": "NDA" },
+      { "id": "others", "name": "Others & Independents", "abbr": "OTH", "seats": 59, "alliance": "Other" }
+    ],
+    "alliances": {
+      "nda": { "name": "National Democratic Alliance", "seats": 293, "color": "nda" },
+      "india": { "name": "I.N.D.I.A", "seats": 234, "color": "india" },
+      "others": { "name": "Others", "seats": 16, "color": "others" }
+    }
+  },
+  "rajyaSabha": {
+    "totalSeats": 245,
+    "majorityMark": 123,
+    "results": [
+      { "id": "bjp", "name": "Bharatiya Janata Party", "abbr": "BJP", "seats": 97, "alliance": "NDA" },
+      { "id": "inc", "name": "Indian National Congress", "abbr": "INC", "seats": 29, "alliance": "INDIA" },
+      { "id": "tmc", "name": "All India Trinamool Congress", "abbr": "TMC", "seats": 13, "alliance": "INDIA" },
+      { "id": "aap", "name": "Aam Aadmi Party", "abbr": "AAP", "seats": 10, "alliance": "INDIA" },
+      { "id": "dmk", "name": "Dravida Munnetra Kazhagam", "abbr": "DMK", "seats": 10, "alliance": "INDIA" },
+      { "id": "bjd", "name": "Biju Janata Dal", "abbr": "BJD", "seats": 9, "alliance": "Other" },
+      { "id": "ysrcp", "name": "YSR Congress Party", "abbr": "YSRCP", "seats": 9, "alliance": "Other" },
+      { "id": "others", "name": "Others", "abbr": "OTH", "seats": 68, "alliance": "Other" }
+    ]
+  },
+  "states": [
+    {
+      "id": "mh",
+      "name": "Maharashtra",
+      "year": 2024,
+      "totalSeats": 288,
+      "majority": 145,
+      "results": [
+        { "party": "BJP", "seats": 132 },
+        { "party": "SHS", "seats": 57 },
+        { "party": "NCP", "seats": 41 },
+        { "party": "INC", "seats": 16 },
+        { "party": "SS(UBT)", "seats": 20 }
+      ],
+      "rulingParty": "Mahayuti (NDA)"
+    },
+    {
+      "id": "ka",
+      "name": "Karnataka",
+      "year": 2023,
+      "totalSeats": 224,
+      "majority": 113,
+      "results": [
+        { "party": "INC", "seats": 135 },
+        { "party": "BJP", "seats": 66 },
+        { "party": "JD(S)", "seats": 19 }
+      ],
+      "rulingParty": "INC"
+    },
+    {
+      "id": "mp",
+      "name": "Madhya Pradesh",
+      "year": 2023,
+      "totalSeats": 230,
+      "majority": 116,
+      "results": [
+        { "party": "BJP", "seats": 163 },
+        { "party": "INC", "seats": 66 },
+        { "party": "BSP", "seats": 1 }
+      ],
+      "rulingParty": "BJP"
+    },
+    {
+      "id": "rj",
+      "name": "Rajasthan",
+      "year": 2023,
+      "totalSeats": 200,
+      "majority": 101,
+      "results": [
+        { "party": "BJP", "seats": 115 },
+        { "party": "INC", "seats": 69 },
+        { "party": "Others", "seats": 16 }
+      ],
+      "rulingParty": "BJP"
+    },
+    {
+      "id": "dl",
+      "name": "Delhi",
+      "year": 2020,
+      "totalSeats": 70,
+      "majority": 36,
+      "results": [
+        { "party": "AAP", "seats": 62 },
+        { "party": "BJP", "seats": 8 },
+        { "party": "INC", "seats": 0 }
+      ],
+      "rulingParty": "AAP"
+    }
+  ]
+}
